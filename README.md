@@ -166,7 +166,10 @@ middle between the best bid and the best ask, whatever the distance between them
 is the number of records that count, `n_late_records` that of the records committed too late,
 `n_excluded_extreme` that of the others outside the range. Of the records that count,
 `n_abstain` have no estimate, `n_records_fresh` come from a new research round (`fresh`; some
-of them without an estimate) and `n_leak_records` are flagged as exposed.
+of them without an estimate) and `n_leak_records` are flagged as exposed (`leak_flag`): the text that
+the model worked from held, or may have held, a market price, betting odds or somebody's probability of the
+outcome. Records whose `prompt_version` is `fd-prompts-4` or `fd-event-prompts-4` state their estimate beside this
+flag; a later record gives no estimate then, and `leak` as the reason.
 `n_records_independent` have an estimate, are fresh and not flagged; they belong to
 `n_questions_independent` questions in `n_clusters_independent` events. Every record weighs the
 same; there are no means per question.
