@@ -63,7 +63,11 @@ Once per UTC day each ledger commits one manifest (`manifest.json`). It contains
 * `protocol_sha256`: the rules in force (`protocol/<sha256>.json`): selection rule, blend
   weight, the weekly set of freely revealed questions (`free_per_week`, at most so many a
   week, and `free_set_rotation`, the number of volume-rank groups the set rotates through),
-  time limits, scoring method;
+  time limits, scoring method, the models that read the web and make the estimate
+  (`research_model`, `elicit_model`), and the versions of the check on the reader's notes
+  (`notes_check`) and of what the forecaster learns of earlier questions of the same series
+  (`earlier_questions`: their titles, stated ends and days of decision). A name that a
+  protocol of the first days lacks was added later: there was no such part before;
 * `prev_manifest_sha256`: the hash of the previous manifest of the same ledger. This
   chain is what makes `HEAD.json` pin the whole history;
 * `committed_at`: the time of the commit.
