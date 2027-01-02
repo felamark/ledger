@@ -1,0 +1,2706 @@
+{
+  "generated_at": "2027-01-02T12:16:09Z",
+  "as_of_day": "2027-01-02",
+  "method_version": "score-v4",
+  "params": {
+    "min_n_display": 20,
+    "min_clusters_display": 10,
+    "claim_looks": [
+      1000,
+      2000,
+      4000
+    ],
+    "min_clusters_claim": 300,
+    "claim_ci_level_bp": 9900,
+    "extreme_lo_bp": 300,
+    "extreme_hi_bp": 9700,
+    "bootstrap_iterations": 10000,
+    "bootstrap_seed": 20261207,
+    "ci_level_bp": 9500
+  },
+  "head": {
+    "M": "489ff11bdd3cc3b0c88aed7b0a9b5ed7a523d4c8707a1960ac09ed09f5bc37aa",
+    "Q": "f24a4c62da3337770464ee43de678c85a497d22f80f6fe400611b597563da62b"
+  },
+  "slices": [
+    {
+      "ledger": "M",
+      "slice": "all",
+      "n_questions": 5,
+      "n_clusters": 4,
+      "n_weeks": 1,
+      "n_entered": 46,
+      "n_open": 39,
+      "n_scored_no_estimate": 0,
+      "n_scored_no_record": 0,
+      "n_corrected": 0,
+      "n_records": 9,
+      "n_records_fresh": 9,
+      "n_records_independent": 6,
+      "n_questions_independent": 4,
+      "n_clusters_independent": 3,
+      "n_excluded_extreme": 6,
+      "n_late_records": 0,
+      "n_abstain": 0,
+      "n_leak_records": 3,
+      "n_void": 0,
+      "n_withdrawn": 0,
+      "n_withdrawn_resolved": 0,
+      "n_resolved_not_due": 1,
+      "n_due_unresolved": 1,
+      "brier_published": null,
+      "brier_reference": null,
+      "brier_own": 0.06783433333333334,
+      "brier_reference_own": null,
+      "brier_independent": 0.0999,
+      "brier_reference_independent": null,
+      "bss_published": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_own": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "alpha_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "interval_coverage": {
+        "value": 1.0,
+        "lo": null,
+        "hi": null
+      },
+      "display_allowed": false,
+      "display_independent_allowed": false,
+      "claim_look": null,
+      "adds_information_allowed": false,
+      "beats_market_allowed": false,
+      "calibration_published": [],
+      "calibration_own": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 3,
+          "n_questions": 2,
+          "mean_forecast": 0.05566666666666667,
+          "observed": 0.0
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 2,
+          "n_questions": 1,
+          "mean_forecast": 0.125,
+          "observed": 0.0
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 1,
+          "n_questions": 1,
+          "mean_forecast": 0.3,
+          "observed": 0.0
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 1,
+          "n_questions": 1,
+          "mean_forecast": 0.68,
+          "observed": 0.0
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 2,
+          "n_questions": 1,
+          "mean_forecast": 0.915,
+          "observed": 1.0
+        }
+      ],
+      "calibration_independent": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 1,
+          "n_questions": 1,
+          "mean_forecast": 0.08,
+          "observed": 0.0
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 2,
+          "n_questions": 1,
+          "mean_forecast": 0.125,
+          "observed": 0.0
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 1,
+          "n_questions": 1,
+          "mean_forecast": 0.3,
+          "observed": 0.0
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 1,
+          "n_questions": 1,
+          "mean_forecast": 0.68,
+          "observed": 0.0
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 1,
+          "n_questions": 1,
+          "mean_forecast": 0.91,
+          "observed": 1.0
+        }
+      ]
+    },
+    {
+      "ledger": "M",
+      "slice": "category:culture",
+      "n_questions": 1,
+      "n_clusters": 1,
+      "n_weeks": 1,
+      "n_entered": 2,
+      "n_open": 1,
+      "n_scored_no_estimate": 0,
+      "n_scored_no_record": 0,
+      "n_corrected": 0,
+      "n_records": 3,
+      "n_records_fresh": 3,
+      "n_records_independent": 3,
+      "n_questions_independent": 1,
+      "n_clusters_independent": 1,
+      "n_excluded_extreme": 0,
+      "n_late_records": 0,
+      "n_abstain": 0,
+      "n_leak_records": 0,
+      "n_void": 0,
+      "n_withdrawn": 0,
+      "n_withdrawn_resolved": 0,
+      "n_resolved_not_due": 0,
+      "n_due_unresolved": 0,
+      "brier_published": null,
+      "brier_reference": null,
+      "brier_own": 0.04083333333333333,
+      "brier_reference_own": null,
+      "brier_independent": 0.04083333333333333,
+      "brier_reference_independent": null,
+      "bss_published": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_own": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "alpha_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "interval_coverage": {
+        "value": 1.0,
+        "lo": null,
+        "hi": null
+      },
+      "display_allowed": false,
+      "display_independent_allowed": false,
+      "claim_look": null,
+      "adds_information_allowed": false,
+      "beats_market_allowed": false,
+      "calibration_published": [],
+      "calibration_own": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 2,
+          "n_questions": 1,
+          "mean_forecast": 0.125,
+          "observed": 0.0
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 1,
+          "n_questions": 1,
+          "mean_forecast": 0.3,
+          "observed": 0.0
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        }
+      ],
+      "calibration_independent": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 2,
+          "n_questions": 1,
+          "mean_forecast": 0.125,
+          "observed": 0.0
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 1,
+          "n_questions": 1,
+          "mean_forecast": 0.3,
+          "observed": 0.0
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        }
+      ]
+    },
+    {
+      "ledger": "M",
+      "slice": "category:economics",
+      "n_questions": 0,
+      "n_clusters": 0,
+      "n_weeks": 0,
+      "n_entered": 5,
+      "n_open": 5,
+      "n_scored_no_estimate": 0,
+      "n_scored_no_record": 0,
+      "n_corrected": 0,
+      "n_records": 0,
+      "n_records_fresh": 0,
+      "n_records_independent": 0,
+      "n_questions_independent": 0,
+      "n_clusters_independent": 0,
+      "n_excluded_extreme": 0,
+      "n_late_records": 0,
+      "n_abstain": 0,
+      "n_leak_records": 0,
+      "n_void": 0,
+      "n_withdrawn": 0,
+      "n_withdrawn_resolved": 0,
+      "n_resolved_not_due": 0,
+      "n_due_unresolved": 0,
+      "brier_published": null,
+      "brier_reference": null,
+      "brier_own": null,
+      "brier_reference_own": null,
+      "brier_independent": null,
+      "brier_reference_independent": null,
+      "bss_published": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_own": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "alpha_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "interval_coverage": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "display_allowed": false,
+      "display_independent_allowed": false,
+      "claim_look": null,
+      "adds_information_allowed": false,
+      "beats_market_allowed": false,
+      "calibration_published": [],
+      "calibration_own": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        }
+      ],
+      "calibration_independent": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        }
+      ]
+    },
+    {
+      "ledger": "M",
+      "slice": "category:elections",
+      "n_questions": 0,
+      "n_clusters": 0,
+      "n_weeks": 0,
+      "n_entered": 9,
+      "n_open": 9,
+      "n_scored_no_estimate": 0,
+      "n_scored_no_record": 0,
+      "n_corrected": 0,
+      "n_records": 0,
+      "n_records_fresh": 0,
+      "n_records_independent": 0,
+      "n_questions_independent": 0,
+      "n_clusters_independent": 0,
+      "n_excluded_extreme": 0,
+      "n_late_records": 0,
+      "n_abstain": 0,
+      "n_leak_records": 0,
+      "n_void": 0,
+      "n_withdrawn": 0,
+      "n_withdrawn_resolved": 0,
+      "n_resolved_not_due": 0,
+      "n_due_unresolved": 0,
+      "brier_published": null,
+      "brier_reference": null,
+      "brier_own": null,
+      "brier_reference_own": null,
+      "brier_independent": null,
+      "brier_reference_independent": null,
+      "bss_published": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_own": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "alpha_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "interval_coverage": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "display_allowed": false,
+      "display_independent_allowed": false,
+      "claim_look": null,
+      "adds_information_allowed": false,
+      "beats_market_allowed": false,
+      "calibration_published": [],
+      "calibration_own": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        }
+      ],
+      "calibration_independent": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        }
+      ]
+    },
+    {
+      "ledger": "M",
+      "slice": "category:finance",
+      "n_questions": 0,
+      "n_clusters": 0,
+      "n_weeks": 0,
+      "n_entered": 6,
+      "n_open": 6,
+      "n_scored_no_estimate": 0,
+      "n_scored_no_record": 0,
+      "n_corrected": 0,
+      "n_records": 0,
+      "n_records_fresh": 0,
+      "n_records_independent": 0,
+      "n_questions_independent": 0,
+      "n_clusters_independent": 0,
+      "n_excluded_extreme": 0,
+      "n_late_records": 0,
+      "n_abstain": 0,
+      "n_leak_records": 0,
+      "n_void": 0,
+      "n_withdrawn": 0,
+      "n_withdrawn_resolved": 0,
+      "n_resolved_not_due": 0,
+      "n_due_unresolved": 0,
+      "brier_published": null,
+      "brier_reference": null,
+      "brier_own": null,
+      "brier_reference_own": null,
+      "brier_independent": null,
+      "brier_reference_independent": null,
+      "bss_published": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_own": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "alpha_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "interval_coverage": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "display_allowed": false,
+      "display_independent_allowed": false,
+      "claim_look": null,
+      "adds_information_allowed": false,
+      "beats_market_allowed": false,
+      "calibration_published": [],
+      "calibration_own": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        }
+      ],
+      "calibration_independent": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        }
+      ]
+    },
+    {
+      "ledger": "M",
+      "slice": "category:geopolitics",
+      "n_questions": 1,
+      "n_clusters": 1,
+      "n_weeks": 1,
+      "n_entered": 10,
+      "n_open": 7,
+      "n_scored_no_estimate": 0,
+      "n_scored_no_record": 0,
+      "n_corrected": 0,
+      "n_records": 1,
+      "n_records_fresh": 1,
+      "n_records_independent": 0,
+      "n_questions_independent": 0,
+      "n_clusters_independent": 0,
+      "n_excluded_extreme": 2,
+      "n_late_records": 0,
+      "n_abstain": 0,
+      "n_leak_records": 1,
+      "n_void": 0,
+      "n_withdrawn": 0,
+      "n_withdrawn_resolved": 0,
+      "n_resolved_not_due": 1,
+      "n_due_unresolved": 1,
+      "brier_published": null,
+      "brier_reference": null,
+      "brier_own": 0.00048399999999999995,
+      "brier_reference_own": null,
+      "brier_independent": null,
+      "brier_reference_independent": null,
+      "bss_published": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_own": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "alpha_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "interval_coverage": {
+        "value": 1.0,
+        "lo": null,
+        "hi": null
+      },
+      "display_allowed": false,
+      "display_independent_allowed": false,
+      "claim_look": null,
+      "adds_information_allowed": false,
+      "beats_market_allowed": false,
+      "calibration_published": [],
+      "calibration_own": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 1,
+          "n_questions": 1,
+          "mean_forecast": 0.022,
+          "observed": 0.0
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        }
+      ],
+      "calibration_independent": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        }
+      ]
+    },
+    {
+      "ledger": "M",
+      "slice": "category:politics",
+      "n_questions": 0,
+      "n_clusters": 0,
+      "n_weeks": 0,
+      "n_entered": 2,
+      "n_open": 2,
+      "n_scored_no_estimate": 0,
+      "n_scored_no_record": 0,
+      "n_corrected": 0,
+      "n_records": 0,
+      "n_records_fresh": 0,
+      "n_records_independent": 0,
+      "n_questions_independent": 0,
+      "n_clusters_independent": 0,
+      "n_excluded_extreme": 0,
+      "n_late_records": 0,
+      "n_abstain": 0,
+      "n_leak_records": 0,
+      "n_void": 0,
+      "n_withdrawn": 0,
+      "n_withdrawn_resolved": 0,
+      "n_resolved_not_due": 0,
+      "n_due_unresolved": 0,
+      "brier_published": null,
+      "brier_reference": null,
+      "brier_own": null,
+      "brier_reference_own": null,
+      "brier_independent": null,
+      "brier_reference_independent": null,
+      "bss_published": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_own": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "alpha_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "interval_coverage": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "display_allowed": false,
+      "display_independent_allowed": false,
+      "claim_look": null,
+      "adds_information_allowed": false,
+      "beats_market_allowed": false,
+      "calibration_published": [],
+      "calibration_own": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        }
+      ],
+      "calibration_independent": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        }
+      ]
+    },
+    {
+      "ledger": "M",
+      "slice": "category:science",
+      "n_questions": 1,
+      "n_clusters": 1,
+      "n_weeks": 1,
+      "n_entered": 1,
+      "n_open": 0,
+      "n_scored_no_estimate": 0,
+      "n_scored_no_record": 0,
+      "n_corrected": 0,
+      "n_records": 1,
+      "n_records_fresh": 1,
+      "n_records_independent": 1,
+      "n_questions_independent": 1,
+      "n_clusters_independent": 1,
+      "n_excluded_extreme": 2,
+      "n_late_records": 0,
+      "n_abstain": 0,
+      "n_leak_records": 0,
+      "n_void": 0,
+      "n_withdrawn": 0,
+      "n_withdrawn_resolved": 0,
+      "n_resolved_not_due": 0,
+      "n_due_unresolved": 0,
+      "brier_published": null,
+      "brier_reference": null,
+      "brier_own": 0.4624000000000001,
+      "brier_reference_own": null,
+      "brier_independent": 0.4624000000000001,
+      "brier_reference_independent": null,
+      "bss_published": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_own": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "alpha_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "interval_coverage": {
+        "value": 1.0,
+        "lo": null,
+        "hi": null
+      },
+      "display_allowed": false,
+      "display_independent_allowed": false,
+      "claim_look": null,
+      "adds_information_allowed": false,
+      "beats_market_allowed": false,
+      "calibration_published": [],
+      "calibration_own": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 1,
+          "n_questions": 1,
+          "mean_forecast": 0.68,
+          "observed": 0.0
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        }
+      ],
+      "calibration_independent": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 1,
+          "n_questions": 1,
+          "mean_forecast": 0.68,
+          "observed": 0.0
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        }
+      ]
+    },
+    {
+      "ledger": "M",
+      "slice": "category:tech",
+      "n_questions": 2,
+      "n_clusters": 1,
+      "n_weeks": 1,
+      "n_entered": 5,
+      "n_open": 3,
+      "n_scored_no_estimate": 0,
+      "n_scored_no_record": 0,
+      "n_corrected": 0,
+      "n_records": 4,
+      "n_records_fresh": 4,
+      "n_records_independent": 2,
+      "n_questions_independent": 2,
+      "n_clusters_independent": 1,
+      "n_excluded_extreme": 2,
+      "n_late_records": 0,
+      "n_abstain": 0,
+      "n_leak_records": 2,
+      "n_void": 0,
+      "n_withdrawn": 0,
+      "n_withdrawn_resolved": 0,
+      "n_resolved_not_due": 0,
+      "n_due_unresolved": 0,
+      "brier_published": null,
+      "brier_reference": null,
+      "brier_own": 0.006281249999999997,
+      "brier_reference_own": null,
+      "brier_independent": 0.007249999999999998,
+      "brier_reference_independent": null,
+      "bss_published": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_own": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "alpha_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "interval_coverage": {
+        "value": 1.0,
+        "lo": null,
+        "hi": null
+      },
+      "display_allowed": false,
+      "display_independent_allowed": false,
+      "claim_look": null,
+      "adds_information_allowed": false,
+      "beats_market_allowed": false,
+      "calibration_published": [],
+      "calibration_own": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 2,
+          "n_questions": 1,
+          "mean_forecast": 0.0725,
+          "observed": 0.0
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 2,
+          "n_questions": 1,
+          "mean_forecast": 0.915,
+          "observed": 1.0
+        }
+      ],
+      "calibration_independent": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 1,
+          "n_questions": 1,
+          "mean_forecast": 0.08,
+          "observed": 0.0
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 1,
+          "n_questions": 1,
+          "mean_forecast": 0.91,
+          "observed": 1.0
+        }
+      ]
+    },
+    {
+      "ledger": "Q",
+      "slice": "all",
+      "n_questions": 0,
+      "n_clusters": 0,
+      "n_weeks": 0,
+      "n_entered": 37,
+      "n_open": 37,
+      "n_scored_no_estimate": 0,
+      "n_scored_no_record": 0,
+      "n_corrected": 0,
+      "n_records": 0,
+      "n_records_fresh": 0,
+      "n_records_independent": 0,
+      "n_questions_independent": 0,
+      "n_clusters_independent": 0,
+      "n_excluded_extreme": 0,
+      "n_late_records": 0,
+      "n_abstain": 0,
+      "n_leak_records": 0,
+      "n_void": 0,
+      "n_withdrawn": 0,
+      "n_withdrawn_resolved": 0,
+      "n_resolved_not_due": 0,
+      "n_due_unresolved": 0,
+      "brier_published": null,
+      "brier_reference": null,
+      "brier_own": null,
+      "brier_reference_own": null,
+      "brier_independent": null,
+      "brier_reference_independent": null,
+      "bss_published": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_own": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "alpha_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "interval_coverage": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "display_allowed": false,
+      "display_independent_allowed": false,
+      "claim_look": null,
+      "adds_information_allowed": false,
+      "beats_market_allowed": false,
+      "calibration_published": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        }
+      ],
+      "calibration_own": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        }
+      ],
+      "calibration_independent": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        }
+      ]
+    },
+    {
+      "ledger": "Q",
+      "slice": "category:economics",
+      "n_questions": 0,
+      "n_clusters": 0,
+      "n_weeks": 0,
+      "n_entered": 37,
+      "n_open": 37,
+      "n_scored_no_estimate": 0,
+      "n_scored_no_record": 0,
+      "n_corrected": 0,
+      "n_records": 0,
+      "n_records_fresh": 0,
+      "n_records_independent": 0,
+      "n_questions_independent": 0,
+      "n_clusters_independent": 0,
+      "n_excluded_extreme": 0,
+      "n_late_records": 0,
+      "n_abstain": 0,
+      "n_leak_records": 0,
+      "n_void": 0,
+      "n_withdrawn": 0,
+      "n_withdrawn_resolved": 0,
+      "n_resolved_not_due": 0,
+      "n_due_unresolved": 0,
+      "brier_published": null,
+      "brier_reference": null,
+      "brier_own": null,
+      "brier_reference_own": null,
+      "brier_independent": null,
+      "brier_reference_independent": null,
+      "bss_published": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_own": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "bss_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "alpha_independent": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "interval_coverage": {
+        "value": null,
+        "lo": null,
+        "hi": null
+      },
+      "display_allowed": false,
+      "display_independent_allowed": false,
+      "claim_look": null,
+      "adds_information_allowed": false,
+      "beats_market_allowed": false,
+      "calibration_published": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        }
+      ],
+      "calibration_own": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        }
+      ],
+      "calibration_independent": [
+        {
+          "lo_bp": 0,
+          "hi_bp": 1000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 1000,
+          "hi_bp": 2000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 2000,
+          "hi_bp": 3000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 3000,
+          "hi_bp": 4000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 4000,
+          "hi_bp": 5000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 5000,
+          "hi_bp": 6000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 6000,
+          "hi_bp": 7000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 7000,
+          "hi_bp": 8000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 8000,
+          "hi_bp": 9000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        },
+        {
+          "lo_bp": 9000,
+          "hi_bp": 10000,
+          "n": 0,
+          "n_questions": 0,
+          "mean_forecast": null,
+          "observed": null
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "ledger": "M",
+      "first_day": "2026-12-29",
+      "calendar_days": 5,
+      "committed_days": 5,
+      "gap_days": [],
+      "rostered_question_days": 200,
+      "committed_question_days": 197
+    },
+    {
+      "ledger": "Q",
+      "first_day": "2026-12-29",
+      "calendar_days": 5,
+      "committed_days": 5,
+      "gap_days": [],
+      "rostered_question_days": 185,
+      "committed_question_days": 185
+    }
+  ]
+}
